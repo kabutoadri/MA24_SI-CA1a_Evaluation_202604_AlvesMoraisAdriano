@@ -294,9 +294,9 @@ case_paire = 0              # Définit les cases paires vides par défaut
 case_impaire = 1            # Définit les cases impaires comme cases
                             # de jeu par défaut (en bas à gauche sur le
                             # plateau)
-case_blanche = case_paire   # Définit les cases blanches sur les cases
+case_blanche = case_impaire   # Définit les cases blanches sur les cases
                             # paires par défaut
-case_noire = case_impaire   # Définit les cases noires noires sur les
+case_noire = case_paire   # Définit les cases noires noires sur les
                             # cases impaires par défaut
 
 dessine_case = None     # Callback pour dessiner les cases
